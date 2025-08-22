@@ -1,0 +1,29 @@
+h1 {
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    color: aliceblue;
+}
+
+h2 {
+text-align: center;
+color: aliceblue;
+}
+
+body {
+    background-color: gray;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.recuadro {
+    border: 1px solid;
+    display: inline-block;
+    padding: 1opx 20px;
+    background-color: darkblue;
+    border-radius: 12px;
+    text-align: center;
+    margin-top: 40px;
+}

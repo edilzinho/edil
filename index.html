@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>💙</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background: linear-gradient(to bottom right, #0d0d0d, #1a1a40, #301934);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      padding: 40px;
+    }
+
+    .carta {
+      background: rgba(255, 255, 255, 0.1);
+      border: 2px solid #8a2be2;
+      border-radius: 20px;
+      padding: 40px;
+      max-width: 600px;
+      text-align: center;
+      box-shadow: 0px 0px 25px rgba(138, 43, 226, 0.6);
+      backdrop-filter: blur(6px);
+    }
+
+    h1 {
+      color: #87cefa;
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: #dda0dd;
+      font-weight: normal;
+      margin-bottom: 30px;
+    }
+
+    p {
+      font-size: 1.2rem;
+      line-height: 1.6;
+      margin-bottom: 20px;
+      color: #f0f0f0;
+    }
+
+    .frase {
+      font-style: italic;
+      font-size: 1.3rem;
+      color: #ffccff;
+      margin: 30px 0;
+    }
+
+    .boton {
+      display: inline-block;
+      background: linear-gradient(to right, #4b0082, #8a2be2);
+      color: white;
+      text-decoration: none;
+      padding: 12px 25px;
+      border-radius: 30px;
+      font-size: 1.1rem;
+      transition: 0.3s;
+      cursor: pointer;
+    }
+
+    .boton:hover {
+      background: linear-gradient(to right, #8a2be2, #4b0082);
+      transform: scale(1.05);
+    }
+
+    /* Video oculto */
+    .video {
+      display: none;
+      margin-top: 30px;
+    }
+
+    .video iframe {
+      width: 100%;
+      height: 315px;
+      border-radius: 12px;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="carta">
+    <h1>NICOLE <3 </h1>
+    <h2>Te amo con todo mi corazon..</h2>
+
+    <p>
+     Jamas crei tener algo tan lindo y maravilloso en mi vida,
+     gracias por todas las cosas lindas que me das  
+    </p>
+
+    <p class="frase">
+      “Te amo mas de lo que te lo repito a cada rato 💜”
+    </p>
+
+    <p>
+      Prometo cuidarte, respetarte y amarte siempre.  
+      Gracias por ser mi compañera en este viaje llamado VIDA.  
+    </p>
+
+    <a class="boton" onclick="document.querySelector('.video').style.display='block'">TOCAME 🙊</a>
+
+    <div class="video">
+      <!-- Cambia VIDEO_ID por el de tu canción -->
+      <iframe src="https://www.youtube.com/embed/7D_5K1MtUjo
+" allowfullscreen></iframe>
+    </div>
+  </div>
+</body>
+</html>
